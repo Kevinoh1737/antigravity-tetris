@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Tetris</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="left-panel">
+            <div class="info-box">
+                <h2>SCORE</h2>
+                <p id="score">0</p>
+            </div>
+            <div class="info-box">
+                <h2>LINES</h2>
+                <p id="lines">0</p>
+            </div>
+            <div class="info-box">
+                <h2>LEVEL</h2>
+                <p id="level">1</p>
+            </div>
+        </div>
+        <div class="canvas-container">
+            <canvas id="game-board" width="300" height="600"></canvas>
+            <div id="game-over-screen" class="hidden">
+                <h1>GAME OVER</h1>
+                <p>SCORE: <span id="final-score">0</span></p>
+                <button id="restart-btn">RESTART</button>
+            </div>
+            <div id="start-screen">
+                <h1>TETRIS</h1>
+                <button id="start-btn">START GAME</button>
+            </div>
+        </div>
+        <div class="right-panel">
+            <div class="info-box">
+                <h2>NEXT</h2>
+                <canvas id="next-piece" width="120" height="120"></canvas>
+            </div>
+            <div class="controls-hint">
+                <p>&#8592; &#8594; Move</p>
+                <p>&#8593; Rotate</p>
+                <p>&#8595; Drop</p>
+                <p>Space<br>Hard Drop</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
